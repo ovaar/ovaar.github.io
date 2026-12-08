@@ -10,6 +10,7 @@ All writing is licensed CC BY-NC 4.0. Full post text is also in the RSS feed: ht
 
 ## Posts
 
+- [Write laws, not another line in AGENTS.md](https://ovaar.github.io/blog/write-laws-not-agents-md-lines/): A line in AGENTS.md is a request an agent may skip. A check that fails the build is a law. Which corrections deserve one, and how to write it.
 - [Six months of agentic coding: what actually changed](https://ovaar.github.io/blog/six-months-of-agentic-coding-what-actually-changed/): After about 500 merged PRs with coding agents: write constraints instead of code, separate builder and critic, keep PRs small, and verify like a user.
 - [Why std::expected matters for error handling](https://ovaar.github.io/blog/cpp-std-expected-and-std-error-code/): How C++23 std::expected and std::error_code work together: custom error categories, monadic chaining, and why an error category must be a single object per program.
 - [Conan 2.x migration and the lessons learned](https://ovaar.github.io/blog/conan-2x-migration-lessons-learned/): Migrating a C++ product from Conan 1 to 2: recipe and package revisions, toolchain and deps generators, the Conan API, deployers and the pitfalls I hit.
