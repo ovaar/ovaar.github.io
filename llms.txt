@@ -10,6 +10,7 @@ All writing is licensed CC BY-NC 4.0. Full post text is also in the RSS feed: ht
 
 ## Posts
 
+- [C++ stack corruption caused by an empty APIENTRY](https://ovaar.github.io/blog/cpp-stack-corruption-due-to-define/): How one empty #define APIENTRY made every OpenGL extension call on 32-bit Windows pop its arguments twice, why the x64 build never showed it, and how to make the bug impossible.
 - [From Scrum to pods: where the bottleneck goes next](https://ovaar.github.io/blog/from-scrum-to-pods-where-the-bottleneck-goes/): We stopped running Scrum and moved to pods with value pipelines. Each fix moved the bottleneck: bugs, review, preparation, attention, then validation.
 - [Write laws, not another line in AGENTS.md](https://ovaar.github.io/blog/write-laws-not-agents-md-lines/): A line in AGENTS.md is a request an agent may skip. A check that fails the build is a law. Which corrections deserve one, and how to write it.
 - [Six months of agentic coding: what actually changed](https://ovaar.github.io/blog/six-months-of-agentic-coding-what-actually-changed/): After about 500 merged PRs with coding agents: write constraints instead of code, separate builder and critic, keep PRs small, and verify like a user.
